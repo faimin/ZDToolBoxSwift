@@ -180,7 +180,6 @@ struct NSObjectCombineTests {
 
 // MARK: - ZDLocationManager Tests
 
-@available(iOS 15.0, *)
 @MainActor
 private final class FakeLocationProvider: ZDLocationProvider {
     var authorizationStatus: CLAuthorizationStatus
@@ -228,7 +227,6 @@ private final class FakeLocationProvider: ZDLocationProvider {
     }
 }
 
-@available(iOS 15.0, *)
 @MainActor
 struct ZDLocationManagerTests {
     @Test("requestPermissionIfNeeded async should return updated status")
