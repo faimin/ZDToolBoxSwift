@@ -15,6 +15,7 @@
 		C20D66DE2EE680EF0005079D /* ZDViewExtensionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20D66DD2EE680DF0005079D /* ZDViewExtensionTests.swift */; };
 		C2271C2F2F7BBDE800BE7676 /* ZDNSObjectCombineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2271C2E2F7BBDE800BE7676 /* ZDNSObjectCombineTests.swift */; };
 		C27899B72F20B56100C11847 /* ZDMirrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C27899B62F20B55B00C11847 /* ZDMirrorTests.swift */; };
+		C2DB18A12F3A4B0100D1B001 /* ZDDayBoundaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DB18A02F3A4B0100D1B001 /* ZDDayBoundaryTests.swift */; };
 		DA3546AF2B10F36C006ACF2A /* ZDSwiftToolKitDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3546AE2B10F36C006ACF2A /* ZDSwiftToolKitDemoTests.swift */; };
 		DA3546B12B10F39C006ACF2A /* ZDSwiftToolKitDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3546B02B10F39C006ACF2A /* ZDSwiftToolKitDemoUITests.swift */; };
 		DAFC72EA2DD63A87005BD900 /* ZDChainCallerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAFC72E92DD63A87005BD900 /* ZDChainCallerTests.swift */; };
@@ -58,6 +59,7 @@
 		C20D66DD2EE680DF0005079D /* ZDViewExtensionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZDViewExtensionTests.swift; sourceTree = "<group>"; };
 		C2271C2E2F7BBDE800BE7676 /* ZDNSObjectCombineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZDNSObjectCombineTests.swift; sourceTree = "<group>"; };
 		C27899B62F20B55B00C11847 /* ZDMirrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZDMirrorTests.swift; sourceTree = "<group>"; };
+		C2DB18A02F3A4B0100D1B001 /* ZDDayBoundaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZDDayBoundaryTests.swift; sourceTree = "<group>"; };
 		C2CA7F702DCCA212000BF730 /* ZDToolBoxSwiftDemoTests-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ZDToolBoxSwiftDemoTests-Bridging-Header.h"; sourceTree = "<group>"; };
 		DA3546AE2B10F36C006ACF2A /* ZDSwiftToolKitDemoTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ZDSwiftToolKitDemoTests.swift; sourceTree = "<group>"; };
 		DA3546B02B10F39C006ACF2A /* ZDSwiftToolKitDemoUITests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ZDSwiftToolKitDemoUITests.swift; sourceTree = "<group>"; };
@@ -178,6 +180,7 @@
 		FA7083A1255A32E200B523C9 /* ZDToolBoxSwiftDemoTests */ = {
 			isa = PBXGroup;
 			children = (
+				C2DB18A02F3A4B0100D1B001 /* ZDDayBoundaryTests.swift */,
 				C2271C2E2F7BBDE800BE7676 /* ZDNSObjectCombineTests.swift */,
 				DAFC72E92DD63A87005BD900 /* ZDChainCallerTests.swift */,
 				DAFC72EB2DD786E2005BD900 /* ZDDelayTests.swift */,
@@ -462,6 +465,7 @@
 				C20D668C2EE2DFDA0005079D /* ZDViewResultBuilder.swift in Sources */,
 				DAFC72EA2DD63A87005BD900 /* ZDChainCallerTests.swift in Sources */,
 				DAFC72EC2DD786EB005BD900 /* ZDDelayTests.swift in Sources */,
+				C2DB18A12F3A4B0100D1B001 /* ZDDayBoundaryTests.swift in Sources */,
 				C2271C2F2F7BBDE800BE7676 /* ZDNSObjectCombineTests.swift in Sources */,
 				DA3546AF2B10F36C006ACF2A /* ZDSwiftToolKitDemoTests.swift in Sources */,
 				C20D668A2EE2D8A50005079D /* ZDCellExtensionTests.swift in Sources */,
@@ -563,7 +567,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -619,7 +623,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -640,7 +644,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = ZDToolBoxSwiftDemo/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -666,7 +670,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = ZDToolBoxSwiftDemo/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -688,7 +692,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = ZDToolBoxSwiftDemoTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -712,7 +716,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = ZDToolBoxSwiftDemoTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -734,7 +738,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = ZDToolBoxSwiftDemoUITests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -757,7 +761,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = ZDToolBoxSwiftDemoUITests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
